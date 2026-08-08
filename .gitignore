@@ -1,0 +1,23 @@
+# Arquivos compilados Java
+*.class
+
+# Diretórios de compilação
+bin/
+out/
+build/
+target/
+
+# Pacotes e arquivos gerados
+*.jar
+*.war
+
+# IDEs
+.vscode/
+.idea/
+.project
+.classpath
+.settings/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
